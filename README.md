@@ -1,4 +1,6 @@
 # Draw option expiry graphs
+This is a quick tool I developed while considering the purchase of some stock options. I wanted a fast way to visualize the payoff at expiry for different positions before committing any money. It's a personal utility, not financial advice.
+
 Call and put options can be bought and sold (long and short). They can be combined in interesting ways. This application is intended to help view the payout at expiry when options are chained together.
 
 `./options.py --help`
